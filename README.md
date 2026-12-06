@@ -2,7 +2,7 @@
 
 Personal portfolio website of **Akash H**, a B.E. Electronics & Communication Engineering graduate (2026) aiming for a career in **VLSI Design Verification and Physical Design**, with hands-on experience in embedded systems, robotics and EV systems.
 
-**Live site:** https://your-link.vercel.app *(replace with your Vercel link)*
+**Live site:** https://akashh-portfolio-zeta.vercel.app*
 
 ---
 
